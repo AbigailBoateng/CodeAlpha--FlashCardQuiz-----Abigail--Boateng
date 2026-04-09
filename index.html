@@ -1,0 +1,49 @@
+ <!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Flashcard Quiz App</title>
+        <link rel="stylesheet" href="style.css">
+    </head>
+
+    <body>
+        <div class="container">
+            <h1>Flashcard Quiz</h1>
+            <div class="card" id="card">
+                <div class="card-inner" id="card-inner">
+                    <div class="card-front">
+                        <p id="question">Question here...</p>
+                    </div>
+                    <div class="card-back">
+                        <p id="answer">Answer here...</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="navigate">
+                <button id="prev-btn">Previous</button>
+                <button id="flip-btn">Show Answer</button>
+                <button id="next-btn">Next</button>
+            </div>
+
+            <div class="controls">
+                <button id="add-btn">Add New Card</button>
+                <button id="delete-btn">Delete Current Card</button>
+            </div>
+        </div>
+
+        <div id="modal" class="modal hidden">
+            <div class="modal-content">
+                <h3>Add New Flashcard</h3>
+                <input type="text" id="new-question" placeholder="Enter Question">
+                <input type="text" id="new-answer" placeholder="Enter Answer">
+                <button id="save-btn">Save Card</button>
+                <button id="close-btn">Cancel</button>
+            </div>
+        </div>
+        <script src="script.js"></script>
+    </body>
+</html> 
+
+
